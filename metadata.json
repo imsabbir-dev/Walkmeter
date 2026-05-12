@@ -1,0 +1,6 @@
+{
+  "name": "WalkMeter Offline",
+  "description": "A fully offline-first, battery-efficient walking distance and speed tracker with sensor fusion and live voice feedback.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["offline", "location", "sensors"]
+}

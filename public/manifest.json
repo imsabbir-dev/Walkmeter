@@ -1,0 +1,17 @@
+{
+  "name": "WalkMeter Offline",
+  "short_name": "WalkMeter",
+  "description": "Offline Walking Distance Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3233/3233483.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
